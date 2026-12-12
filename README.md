@@ -10,6 +10,14 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/vibe%20coding-AI%20assisted-8a2be2" alt="vibe coding">
+</p>
+
+> **Vibe coding 产物**
+>
+> 本项目的需求拆解、代码、测试和文档主要在 AI 辅助下迭代生成。它能运行、有测试覆盖，但不代表已经过专业安全审计或生产验证。涉及启动项、服务、电源计划等系统操作前，请自行审查代码和影响。
+
+<p align="center">
   <a href="https://github.com/ximitesccc/WinPulse/releases"><img src="https://img.shields.io/badge/release-v1.0.0-1f6aa5" alt="release"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows&logoColor=white" alt="Windows">
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
