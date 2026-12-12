@@ -1,0 +1,4 @@
+# Optional legacy CustomTkinter GUI (winpulse/gui.py). Not used by app.py.
+customtkinter>=5.2.0,<6.0
+matplotlib>=3.8.0,<4.0
+psutil>=5.9.0,<8.0
