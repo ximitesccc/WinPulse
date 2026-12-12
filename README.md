@@ -15,6 +15,7 @@
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PyQt6-6.x-41CD52?logo=qt&logoColor=white" alt="PyQt6">
   <img src="https://img.shields.io/badge/tests-59%20passing-2f6b46" alt="tests">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--only-2f6b46" alt="GPL-3.0"></a>
 </p>
 
 <p align="center">
@@ -71,6 +72,14 @@ python -m venv .venv
 - 不做无法验证的“优化”。
 
 ---
+
+## License
+
+WinPulse is licensed under the **GNU General Public License v3.0 only**.
+
+Copyright (C) 2026 ximitesccc.
+
+See [LICENSE](LICENSE) for the full text. If you distribute modified versions, keep the source available under the same license.
 
 ## 0. 主动决策
 
@@ -166,6 +175,7 @@ winpulse/
 ├── requirements-legacy.txt      # 可选旧版 CustomTkinter GUI 依赖
 ├── README.md
 ├── .gitignore
+├── LICENSE                      # GNU GPL v3.0
 ├── tests/
 │   ├── test_cleaner.py          # 隔离区清理/还原/彻底删除
 │   ├── test_logger.py           # SQLite 日志、指标、CSV/JSON 导出
