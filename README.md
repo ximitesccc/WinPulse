@@ -1,15 +1,74 @@
-# WinPulse · Windows 系统观察台
+<p align="center">
+  <img src="WinPulse.png" width="96" alt="WinPulse icon">
+</p>
 
-一个轻量、可解释、默认不自动“优化”的 Windows 监控与清理工具。重点不是“一键提速”，而是：
+<h1 align="center">WinPulse</h1>
 
-- 指标从哪来、多久采样一次，都有明确说明；
-- 每个会改变系统的操作，都必须由用户确认；
-- 能回滚的写 SQLite 备份，不能回滚的明确标记；
-- 受保护的系统启动项只展示，不允许修改。
+<p align="center">
+  <b>可解释的 Windows 监控、诊断与可回滚操作</b><br>
+  不承诺提升性能，不自动“优化”，不隐藏系统改动。
+</p>
 
-> **本工具不保证提升性能，优化效果因机器状态而异。**
->
-> 它不会安装驱动、不会注入进程、不会修改系统内核参数，也不会在后台自动执行任何清理或“加速”。
+<p align="center">
+  <a href="https://github.com/ximitesccc/WinPulse/releases"><img src="https://img.shields.io/badge/release-v1.0.0-1f6aa5" alt="release"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyQt6-6.x-41CD52?logo=qt&logoColor=white" alt="PyQt6">
+  <img src="https://img.shields.io/badge/tests-59%20passing-2f6b46" alt="tests">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/dashboard-top.png" alt="WinPulse 主页" width="100%">
+</p>
+
+## 功能亮点
+
+- **主页一眼看清**：CPU、GPU、电源、温度、内存、硬盘六张状态卡。
+- **历史趋势**：CPU/内存/磁盘、GPU 温度/显存、电池电量/健康度，可切换 1 小时到 30 天。
+- **诊断快照**：保存当前状态、保存基线、对比两个快照和启动项/服务/任务变化。
+- **可回滚操作**：启动项、服务启动类型、电源计划、内存建议、清理隔离区都有记录。
+- **只读解释**：服务依赖、进程磁盘 I/O、网络连接、崩溃事件、温度/电池。
+- **安全边界**：不做注册表清理、不限时“一键优化”、不自动切换电源计划、不结束进程。
+- **左侧导航**：分组菜单，鼠标靠近展开、移开收起，页面仍保持独立。
+
+## 历史趋势预览
+
+<img src="docs/screenshots/history.png" alt="历史趋势" width="100%">
+
+## 快速开始
+
+### 方式一：下载 Release
+
+1. 打开 [Releases](https://github.com/ximitesccc/WinPulse/releases)
+2. 下载 `WinPulse-1.0.0.zip`
+3. 解压后先创建本地环境：
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+```
+
+4. 双击 `WinPulse.exe`，或运行 `run_console.cmd` 查看调试输出。
+
+> `WinPulse.exe` 是无控制台启动器，仍需要同目录下的 `.venv` 和源码；不是独立打包发行版。
+
+### 方式二：从源码运行
+
+```powershell
+git clone https://github.com/ximitesccc/WinPulse.git
+cd WinPulse
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe launch_winpulse.pyw
+```
+
+## 项目原则
+
+- 指标来源和采样间隔都有说明；
+- 每个改变系统的操作都必须用户确认；
+- 能回滚的写入 SQLite 备份，不能回滚的明确标记；
+- 受保护的系统启动项只展示，不允许修改；
+- 不做无法验证的“优化”。
 
 ---
 
