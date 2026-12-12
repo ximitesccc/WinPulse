@@ -1,0 +1,7 @@
+psutil>=5.9.0,<8.0
+PyQt6>=6.7.0,<7.0
+pyqtgraph>=0.14.0,<1.0
+PyOpenGL>=3.1.0,<4.0
+nvidia-ml-py
+amd-adlx
+# No pythonnet/LibreHardwareMonitorLib: CPU sensors would add a driver/admin risk.
